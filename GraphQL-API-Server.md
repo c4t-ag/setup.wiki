@@ -1,11 +1,11 @@
 Steps to get the API Server up-and-running:
 
 Prerequisites:
-* Make sure to have a MongoDB instance up-and-running
+* A MongoDB instance is already up-and-running
 
 Build, Configure, Execute:
 * Clone the git repository: https://github.com/chain4travel/fantom-api-graphql
-* Make sure you have a recent version of Go (>= 1.13)
+* Make sure a recent version of Go (>= 1.13) is installed
 * Build the `apiserver` executable by executing `make` in the repository root directory 
 * The executable is now located in `build/apiserver`
 * Copy the sample configuration from `internal/config/default_config.json` to `build/config.json`

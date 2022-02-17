@@ -10,7 +10,7 @@ Build, Configure, Execute:
 * The executable is now located in `build/apiserver`
 * Copy the sample configuration from `internal/config/default_config.json` to `build/config.json`
 * Change the configuration:
-    * Change the path to the ipc file in the configuration from `"url": "/path/to/opera.ipc"` to (maybe an expansion of the :
+    * Change the path to the ipc file in the configuration from `"url": "/path/to/opera.ipc"` to (maybe an expansion of the home directory is needed) :
     ```
        "opera": {
            "url": "~/.opera/testnet/opera.ipc"

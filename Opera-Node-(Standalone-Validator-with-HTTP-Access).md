@@ -21,7 +21,7 @@ $ opera validator new
     * The secret file is also needed later - just remember the path it's located
 * Create a genesis block in the new chain via:
 ```
-$ opera --validator.pubkey VALIDATOR_PUBKEY creategenesis testnet.g
+$ opera --validator.pubkey VALIDATOR_PUBKEY --creategenesis.chainid=555 creategenesis testnet.g
 ```
 * Create the test configuration to work with via:
 ```
